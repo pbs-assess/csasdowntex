@@ -16,6 +16,8 @@ As of November 2025, **CSAS has no longer accepted PDF versions of Research Docu
 
 As of December 2026, the national publications team prefers the use of .docx Tech Reports via [csasdown](https://github.com/pbs-assess/csasdown) if possible, but will accept PDFs on a case-by-case basis if formatting requires LaTeX and PDF output via csasdowntex. Users are encouraged to respond efficiently implementing any requested changes. Any formatting changes requested by the publications team that require changes within the csasdowntex package can be directed in the Issues tracker in this repository and we will do our best to quickly fix the issues. If you're not sure, open an issue and ask.
 
+Transitioning from csasdowntex LaTeX/PDF output to csasdown .docx output? See the [transition vignette](https://pbs-assess.github.io/csasdown/articles/transitioning-from-csasdowntex.html) as a starting point.
+
 ## Issues
 
 Have a problem? If it's a bug or feature request, please post it as a [GitHub Issue](https://github.com/pbs-assess/csasdowntex/issues). If it's a question on csasdowntex use, we encourage you to use the GitHub [discussion board](https://github.com/pbs-assess/csasdowntex/discussions). Check the [Wiki](https://github.com/pbs-assess/csasdowntex/wiki) for hints and FAQs.
